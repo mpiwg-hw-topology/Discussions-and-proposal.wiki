@@ -1,7 +1,7 @@
 
 # Meeting Agenda
 ***
-Hardware Topology WK Kick-Off Meeting
+Hardware Topology WG Kick-Off Meeting
 
 # Participants
 ***

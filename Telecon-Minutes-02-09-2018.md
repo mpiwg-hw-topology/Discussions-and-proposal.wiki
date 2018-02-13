@@ -1,6 +1,4 @@
 
-### Telecon 1: Friday 02/09/18, 17h GMT+1 for 1 hour
-***
 # Meeting Agenda
 ***
 Hardware Topology WK Kick-Off Meeting

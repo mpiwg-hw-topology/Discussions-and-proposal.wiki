@@ -111,7 +111,7 @@ Indeed, currently is commonly admitted that rank close to each other are
 topologically close. Is it sufficient to consider a 1D map? What about
 more complex topologies?
 
-It appeared clear that any input is welcome and that the WH should be open
+It appeared clear that any input is welcome and that the WG should be open
 on that to allow a clear understanding of HW topology expectations.
 
 ## On the goal

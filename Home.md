@@ -31,11 +31,10 @@ with regard to hardware topology utilization?
 mapping/binding mechanisms provided by process managers and/or RJMS? Can we
 (should we?) standardize this also?
 
-Despite such a wide range of questions, answering them is critical for the understand-
-ing of hierarchical notions at the application level. We plan to first address the hierar-
-chical communicators interface proposal, as presented informally at the MPI Forum
-meeting in Portland (Feb 2017) by Inria, and from there open the discussion to the
-other topics mentioned above.
+Despite such a wide range of questions, answering them is critical for the understanding 
+of hierarchical notions at the application level. We plan to first address the hierarchical 
+communicators interface proposal, as presented informally at the MPI Forum meeting in Portland 
+(Feb 2017) by Inria, and from there open the discussion to the other topics mentioned above.
 
 We envision open and explorative discussions around the hardware topology discovery
-and management idea as members will have the opportunity to provide their existingknowledge and feedback.
+and management idea as members will have the opportunity to provide their existing knowledge and feedback.

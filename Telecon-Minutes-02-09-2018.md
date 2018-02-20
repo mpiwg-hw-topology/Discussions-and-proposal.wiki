@@ -49,6 +49,10 @@ seen as a first proposal to initiate WG discussions.
 Guillaume noted that James Dinan outlined that there were some existing tickets
 dealing with HW topology in terms of new values to *MPI_COMM_SPLIT_TYPES* we should look
 for them and account for the previous discussions in our developments.
+ 
+* [Ticket #297](https://github.com/mpi-forum/mpi-forum-historic/issues/297)
+* [Ticket #372](https://github.com/mpi-forum/mpi-forum-historic/issues/372)
+* [Ticket #485](https://github.com/mpi-forum/mpi-forum-historic/issues/485)
 
 We insisted on the idea that the WG should be as open as possible and accept
 the input from as many people as possible. We see as important to start from

@@ -16,6 +16,7 @@ Hardware Topology WG Kick-Off Meeting
 * Julien Jaeger
 * Knadhu 
 * Edgar Leon
+* Jean-Baptiste Besnard
 
 # Summary
 ***

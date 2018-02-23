@@ -154,9 +154,9 @@ What has to be done for next week
 ----------------------------------------
 * Prepare your ideas for the Portland meeting
 * Add content to the wiki and feel free to use it as a work in progress area:
-        - Jean-Baptiste: describe the MPI-T injection idea
-        - Shinji: Start topology-related use-cases
-        - All: please join us
+  * Jean-Baptiste: describe the MPI-T injection idea
+  * Shinji: Start topology-related use-cases
+  * All: please join us
 * Create some first tickets on current tracks
 * Do the survey to gather as much input as possible (during the F2F)
 

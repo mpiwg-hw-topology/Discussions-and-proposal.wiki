@@ -44,7 +44,7 @@ Guillaume then pursued with a description of his proposal, outlining that
 it was written down in condensed form on the GitHub wiki. He insisted
 that this was only the initial proposal and that the goal of the WG was
 to iterate and discuss it to produce something worth presenting to the Forum.
-The final proposal might, therefore, be very eventually different. He then
+The final proposal might, therefore, be very different. He then
 pointed the WG to the previous ticket links he added inside the first meeting summary.
 The WG will have to study them and to gather inputs relatively to the  reason
 why they were abandoned.
@@ -105,9 +105,9 @@ a *SPLIT_SOCKET* value and would fail to compile if you run elsewhere.
 On this, the MPI-T approach has the advantage of allowing conditional branching if the
 related *topological key* is not found.
 
-The response of Guillaume was that hints could be a way to address the static symbol 
+The response of Guillaume was that *hints* could be a way to address the static symbol 
 dependency. Indeed, runtimes are free to ignore them. As a consequence, a code using them 
-would still be portable (as what is done in MPI-IO, or communicator asserts NDLR). 
+would still be portable (as what is done in MPI-IO, or communicator asserts). 
 The WG agreed that this track was appealing, however, a "counter-argument" was found relative 
 to the optional nature of the hints. Indeed if you add topological constraints you may want  
 to know if they actually did something to assess the quality of your communicator -- is it possible?

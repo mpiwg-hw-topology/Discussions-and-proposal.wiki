@@ -162,18 +162,17 @@ What has to be done for next week
 
 Current TODOs
 -----------------
-* Revive previous tickets linked to the topology
-* See how Sessions URI relate to the split proposal
-* Understand how MPI is subject to the topology (and at which verbosity level)
-* Get input from as many people as possible
-* Prepare tickets on the GitHub to outline our first exploration tracks
+- [ ] Revive previous tickets linked to the topology
+- [ ] See how Sessions URI relate to the split proposal
+- [ ] Understand how MPI is subject to the topology (and at which verbosity level)
+- [ ] Get input from as many people as possible
+- [ ] Prepare tickets on the GitHub to outline our first exploration tracks
 
 New todos:
-* Implement an MPI-T injection library to experiment with the query model
-* Implement as a prototype the distance function in the current library (hsplit)
+- [ ] Implement an MPI-T injection library to experiment with the query model
+- [ ] Implement as a prototype the distance function in the current library (hsplit)
 
 Done Since the Last Meeting
 ---------------------------------
-* See how we can prepare the Portland F2F meeting
-* Have a more detailed presentation of the split proposal (to be completed, though)
-
+- [x] See how we can prepare the Portland F2F meeting
+- [x] Have a more detailed presentation of the split proposal (to be completed, though)

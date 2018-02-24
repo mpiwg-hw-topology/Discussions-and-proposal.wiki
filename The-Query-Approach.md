@@ -19,8 +19,7 @@ constraints that we may list the following:
 
 ## Motivations
 
-In opposition to the direct approach proposed in the Comm Split Type idea, the MPI-T approach aims
-at solely providing the information linked to the topology and leaves its usage to the end-user code.
+In opposition to the direct approach proposed in the [[Comm Split Type idea|Hierarchical Communicators Proposal]], the MPI-T approach aims at solely providing the information linked to the topology and leaves its usage to the end-user code.
 One immediate advantage is that you avoid exposing static constants linked to a given topology level
 in your code, unlike what would happen with split types. The splitting process is instead dependent
 on the existence of a given PVAR that you cant conditionally process. This "optional" support has
@@ -227,4 +226,3 @@ new MPI-T variables possibly for other use-cases.
 - [ ]  Write this MPI-T interposition library
 - [ ]  Implement the first use-cases
 - [ ] See if it leads us somewhere
-

@@ -14,7 +14,7 @@ constraints that we may list the following:
 
 * Avoid impacting the current MPI interface which already has several functions (and maybe too many)
 * Provide a clear and descriptive view of the underlying architecture
-* Fulfil the use-cases identified by the work-group
+* Fulfill the use-cases identified by the work-group
 * It should remain portable and should not expose HW/Vendor specific information in the standard
 
 ## Motivations

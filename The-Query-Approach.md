@@ -211,8 +211,8 @@ tree to account for dedicated resources.
 
 ## MPI-T Injection Prototype
 
-In order to explore the ideas, we mentioned in this document we want to create an MPI-T injection library light enough
-to allow us to explore all the aforementioned ideas (and much more). To do so we want to wrap the MPI-T interface
+In order to explore the ideas mentioned in this document (and much more), we want to create a light MPI-T injection library. 
+To do so we want to wrap the MPI-T interface
 to *lie* to the end-user application by intercepting all MPI calls related to MPI-T. This way we will be able
 to add new information such as the ones devised in this document.
 

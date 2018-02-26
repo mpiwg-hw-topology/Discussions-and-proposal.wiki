@@ -21,7 +21,8 @@ constraints that we may list the following:
 
 In opposition to the direct approach proposed in the [[Comm Split Type idea|Hierarchical Communicators Proposal]], the MPI-T approach aims at solely providing the information linked to the topology and leaves its usage to the end-user code.
 One immediate advantage is that you avoid exposing static constants linked to a given topology level
-in your code, unlike what would happen with split types. The splitting process is instead dependent
+in your code, unlike what would happen with split types. (**GM: there is not such thing in the split
+type proposal **) The splitting process is instead dependent
 on the existence of a given PVAR that you cant conditionally process. This "optional" support has
 to be compared to the possibility of handling these topological functions with hints. However,
 when you provide a hint you cannot know whether the information has been used (is is true ??)

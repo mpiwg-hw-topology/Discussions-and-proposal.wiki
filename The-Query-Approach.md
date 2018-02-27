@@ -21,8 +21,8 @@ constraints that we may list the following:
 
 In opposition to the direct approach proposed in the [[Comm Split Type idea|Hierarchical Communicators Proposal]], the MPI-T approach aims at solely providing the information linked to the topology and leaves its usage to the end-user code.
 One immediate advantage is that you avoid exposing static constants linked to a given topology level
-in your code, unlike what would happen with split types. [ Comment by GM: there is no such thing imposed in the 
-split type approach.] The splitting process is instead dependent
+in your code, unlike what would happen with split types. [_GM comment: there is no such thing imposed in the 
+split type approach._] The splitting process is instead dependent
 on the existence of a given PVAR that you cant conditionally process. This "optional" support has
 to be compared to the possibility of handling these topological functions with hints. However,
 when you provide a hint you cannot know whether the information has been used (is is true ??)
@@ -133,7 +133,7 @@ Here is for example rank *5* actual neighbors:
 In such case, the Manhattan distance is a *correct* estimator and actually describe the topology. However, this cannot be sufficient for more complex topologies which can be arbitrary graphs. We end up in an embedding problem which is by itself complex. If we want coordinates we have to define the embedding of the arbitrary topology graph inside an n-dimensional mesh.
 We are not sure it is easy and this is why our example was a mesh!
 
-- [ ]  Is the n-dimensional rank sufficient to account for all **real** machine topologies can we suppose that all topologies can be embedded in our n-dimensional mesh (considering that we are free to set its dimension). It is tempting to say yes but a graph guru is needed here.
+- [ ]  Is the n-dimensional rank sufficient to account for all **real** machine topologies can we suppose that all topologies can be embedded in our n-dimensional mesh (considering that we are free to set its dimension). It is tempting to say yes but a graph guru is needed here. [_GM: comment: as it happens, we have one in our group: François Pellegrini, the designer of the ([scotch](http://www.labri.fr/perso/pelegrin/scotch/) graph partitioner._]
 - [ ] Is it something realistic?
 
 Getting back to MPI-T and considering the PVAR definition :

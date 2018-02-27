@@ -61,7 +61,7 @@ MPI is the common interface to instantiate parallel jobs. It hides several launc
 and the processes you get is a consequence of the allocation you have made (number of cores per process, locality,... ).
 In this example, we want to ask what is the topology of your communicator.
 
-MPI-T would allow you to attach a *topology* key to all communicator objects. Considering that your machine exposes
+MPI-T would allow you to attach a *physical topology* key to all communicator objects. Considering that your machine exposes
 a network topology such as a torus you may then ask your batch manager to expose slices of this torus which
 could be 2D mesh for example. In such configuration, the embedding of the job topology can be fully described.
 

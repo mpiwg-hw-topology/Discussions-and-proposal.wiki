@@ -272,5 +272,5 @@ With this semantic, it becomes easier to replace sockets with MPI as it is now p
 
  Moreover, it opens the way for more orthogonal computations as explored in length by the Session WG (In-Situ, Tools ...)
 
-Still, MPI has lacked in the Client-Server model due to the two-sided nature of its messages. This has been fixed with Mprobe but with such process layout, Active-Messages become of interest in MPI (bit this is another story).
+Still, MPI may require some extensions in the Client-Server model (encouraged by the setup we present in this Section) as it mainly focusses on two-sided messages (for performance). This has been fixed with Mprobe but with such process layout, Active-Messages become of interest in MPI (but this is another story).
 

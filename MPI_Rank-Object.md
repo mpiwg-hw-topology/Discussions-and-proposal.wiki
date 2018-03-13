@@ -76,11 +76,13 @@ One can see that these coordinates are hierarchical. We have two nodes, two sock
 
 Now consider that we allocate a four process job with two cores per process each MPI_Rank would have the following topological ranks:
 
-/* srun -N=2 -p=2 -c=2 ./a.out
+```
+$ srun -N=2 -p=2 -c=2 ./a.out
 0 - (0,0,*)
 1 - (0,1,*)
 2 - (1,0,*)
 3 - (1,1,*)
+```
 
 One can see that ranks are located in the middle of the hierarchy. It means in this case that the batch manager handles the hierarchy. If the batch manager was not handling the hierarchy (providing 1D leases) we could have ended up with a scalar rank which is close to what MPI provides on COMM_WORLD and it would not be possible to infer any distance -- it is up to the batch manager to define how it enumerates resources.
 

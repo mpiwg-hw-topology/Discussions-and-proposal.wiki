@@ -171,6 +171,8 @@ A "cleaner" option would have been to use data-types but it is forbidden in MPI-
 
 Looking at the **MPI_T_pvar_handle_alloc** call it returns a *count* value which directly gives the number of *type* elements as described in *MPI_T_pvar_get_info*. An enum can then be used to describe the dimensions.
 
+**Martin** recalled the possilibity of attaching informations to an MPI_Rank object, it is explored further in the [[MPI rank object page|MPI_Rank Object]]
+
 ### n-dimensional Rank and Full Topology
 
 Consider that we put hierarchical coordinates on a tree as follows:

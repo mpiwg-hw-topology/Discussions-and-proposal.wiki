@@ -66,8 +66,13 @@ split-type which involves a collective (usually Allather). On this Guillaume pro
 
 * Consistency issue: `MPI_comm_split_type` returns (in our case) the
 _highest_ possible level in the hierarchy in case od redundant levels, 
-whilst  `MPI_Comm_get_min_hlevel` returns the _lowest_ level.**answer: OK, will do and change
-the level returned by `MPI_Comm_split_type` to be the _lowest_ .**
+whilst  `MPI_Comm_get_min_hlevel` returns the _lowest_ level.
+
+**Guillaume edit: after checking this point, the current behaviour of `MPI_Comm_split_type` is already to
+return the lowest level available in case of redundancy. Thus, if a NumaNode features one Package
+that features one L3 cache, all the "Numanode", "Package" and "L3" levels are the same but just one
+is returned. It will be "L3" in this case, and not "NumaNode" as I explained in Portland**
+
 
 * What mechanism is offered to indicate heterogeneous topologies
 

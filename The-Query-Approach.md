@@ -117,7 +117,7 @@ For the sake of simplicity, we use city-block distance:
 ```
 Here we see that we can now account for topological dependencies between ranks, note that
 this definition is tightly bound to the underlying topology and its graph representation.
-For example is the city-block distance is valid it could be because the actual topology
+For example is the city-block distance is valid it could be because of the actual topology
 is in 4-neighbor configuration **how to expose this ?**
 
 Here is for example rank *5* actual neighbors:
@@ -167,7 +167,9 @@ As we can only provide a single value per MPI-T variable we now have two options
 
 A "cleaner" option would have been to use data-types but it is forbidden in MPI-T (see 14.3.5).
 
-- [ ] How can we expose an n-dimensionnal rank inside MPI-T?
+- [X] How can we expose an n-dimensional rank inside MPI-T?
+
+Looking at the **MPI_T_pvar_handle_alloc** call it returns a *count* value which directly gives the number of *type* elements as described in *MPI_T_pvar_get_info*. An enum can then be used to describe the dimensions.
 
 ### n-dimensional Rank and Full Topology
 
@@ -221,7 +223,7 @@ One point which we will have to be careful of is if we want to attach informatio
 we have to capture all the calls related to communicator creation and therefore we cannot limit our
 capture interface solely to MPI-T calls.
 
-It would be interesting to provide an extensible library to be used as vehicle to experiment with
+It would be interesting to provide an extensible library to be used as a vehicle to experiment with
 new MPI-T variables possibly for other use-cases.
 
 - [ ]  Write this MPI-T interposition library

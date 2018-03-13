@@ -32,7 +32,7 @@ We directly see:
 
 # On the Semantic of the Source
 
-In MPI the source rank is omitted inside calls as it is seen as the current rank of the calling process for the communicator passed in parameter. For this reason in the endpoint proposal, the handle differentiating between endpoints is a communicator hosting a single rank. It is, in fact, the only way to differentiate between multiple endpoints as MPI does not have the notion of MPI_Rank which is practically an *endpoint* objectifying the local instance of MPI.
+In MPI the source rank is omitted inside calls as it is seen as the current rank of the calling process for the communicator passed in parameter. For this reason in the [Endpoint Proposal](https://github.com/mpi-forum/mpi-issues/issues/56), the handle differentiating between endpoints is a communicator hosting a single rank. It is, in fact, the only way to differentiate between multiple endpoints as MPI does not have the notion of MPI_Rank which is practically an *endpoint* objectifying the local instance of MPI.
 
 With an MPI_Rank object one may instantiate the whole interface as part of the rank and issue topological queries:
 

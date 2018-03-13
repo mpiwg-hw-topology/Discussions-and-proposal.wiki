@@ -111,7 +111,7 @@ main( ... )
 
 One can see that local ranks may not span outside of a node dimension, how can MPI know it?
 
-From this, the MPI could ask for a given topology in the COMM_WORLD from the batch (this is inspired by the Fujitsu example with the topological allocation)?
+From this, the MPI could ask for a given topology in the COMM_WORLD from the batch, this is inspired by the [Fujitsu Example](http://www.par.univie.ac.at/conference/eurompi2012/docs/s9t1.pdf)?
 
 
 ```
@@ -273,5 +273,4 @@ With this semantic, it becomes easier to replace sockets with MPI as it is now p
  Moreover, it opens the way for more orthogonal computations as explored in length by the Session WG (In-Situ, Tools ...)
 
 Still, MPI has lacked in the Client-Server model due to the two-sided nature of its messages. This has been fixed with Mprobe but with such process layout, Active-Messages become of interest in MPI (bit this is another story).
-
 

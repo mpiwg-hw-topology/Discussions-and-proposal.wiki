@@ -65,13 +65,9 @@ Here is a list of several comments made during the presentation:
 split-type which involves a collective (usually Allather). On this Guillaume proposed an argument to describe how to split the communicator (hint).
 
 * Consistency issue: `MPI_comm_split_type` returns (in our case) the
-_highest_ possible level in the hierarchy in case od redundant levels, 
-whilst  `MPI_Comm_get_min_hlevel` returns the _lowest_ level.
-
-**Guillaume edit: after checking this point, the current behaviour of `MPI_Comm_split_type` is already to
-return the lowest level available in case of redundancy. Thus, if a NumaNode features one Package
-that features one L3 cache, all the "Numanode", "Package" and "L3" levels are the same but just one
-is returned. It will be "L3" in this case, and not "NumaNode" as I explained in Portland**
+_highest_ possible level in the hierarchy in case of redundant levels, 
+whilst  `MPI_Comm_get_min_hlevel` returns the _lowest_ level. **Guillaume edit: this has been fixed and comm_split_type behaviour is now consistent with  get_min_hlevel. Open question: should we be able to return
+all aliases of the returned level?**
 
 
 * What mechanism is offered to indicate heterogeneous topologies

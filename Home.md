@@ -1,5 +1,7 @@
 # Planned telcos/meetings
 ***
+To find the relevant contact information for the online meeting please follow the [link](https://icl.utk.edu/~bosilca/hwmpiwg/). The information will always point to the next WG online meeting.
+
 * 2018/03/29 (Thursday): EU/JP telco at 9am/GMT+1
 * 2018/04/05 (Thursday): JP/US telco at 1am/GMT+1
 * 2018/04/12 (Thursday): EU/US telco at 5pm/GMT+1

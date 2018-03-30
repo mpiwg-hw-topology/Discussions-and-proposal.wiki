@@ -2,17 +2,22 @@
 ***
 To find the relevant contact information for the online meeting please follow the [link](https://icl.utk.edu/~bosilca/hwmpiwg/). The information will always point to the next WG online meeting.
 
+[Google Agenda](https://calendar.google.com/calendar/embed?src=qjue7fo4ll8aoublpss6acp3n0%40group.calendar.google.com&ctz=Europe%2FParis)
+[.ics Agenda](https://calendar.google.com/calendar/ical/qjue7fo4ll8aoublpss6acp3n0%40group.calendar.google.com/public/basic.ics)
+
+
+
 * 2018/03/29 (Thursday): EU/JP telco at 9am/GMT+1
-* 2018/04/05 (Thursday): JP/US telco at 1am/GMT+1
-* 2018/04/12 (Thursday): EU/US telco at 5pm/GMT+1
-* 2018/04/26 (Thursday): EU/JP telco at 9am/GMT+1
-* 2018/05/03 (Thursday): US/JP telco at 1am/GMT+1
-* 2018/05/17 (Thursday): EU/US telco at **4pm/GMT+1**
-* 2018/05/31 (Thursday): EU/JP telco at 9am/GMT+1
-* 2018/06/07 (Thursday): US/JP telco at 1am/GMT+1
+* 2018/04/05 (Thursday): JP/US telco at 1am/GMT+2
+* 2018/04/12 (Thursday): EU/US telco at 5pm/GMT+2
+* 2018/04/26 (Thursday): EU/JP telco at 9am/GMT+2
+* 2018/05/03 (Thursday): US/JP telco at 1am/GMT+2
+* 2018/05/17 (Thursday): EU/US telco at **4pm/GMT+2**
+* 2018/05/31 (Thursday): EU/JP telco at 9am/GMT+2
+* 2018/06/07 (Thursday): US/JP telco at 1am/GMT+2
 * 2018/06/11-13: F2F meeting in Austin (MPI Forum, exact time TBD)
-* 2018/06/21 (Thursday): EU/JP telco at 9am/GMT+1
-* 2018/06/28 (Thursady): US/JP telco at 1am/GMT+1
+* 2018/06/21 (Thursday): EU/JP telco at 9am/GMT+2
+* 2018/06/28 (Thursady): US/JP telco at 1am/GMT+2
 * Summer planning TBD 
 
 # Hardware Topology Working Group Statement
@@ -22,8 +27,8 @@ complex memory hierarchies, accelerators, many-core processors, FPGAs, MPI on ha
 non-coherent memory, heterogeneous architectures, etc. As a consequence, understanding 
 such features and exploiting them at the MPI application level (e.g. data locality) is a 
 challenge that applications envision to address directly. Indeed, MPI still relies on (or 
-enforces) a flat programming model, which is became less relevant with the advent of the 
-heterogeneous manycore era. Despite recent modifications to the standard to address these 
+enforces) a flat programming model, which is becoming less relevant with the advent of the 
+heterogeneous many-core era. Despite recent modifications to the standard to address these 
 scalability issues (e.g. distributed graph interface, neighborhood collectives, etc.), 
 the challenges of hardware topology discovery and management have been left unaddressed 
 by the MPI Forum so far.
@@ -41,15 +46,14 @@ list of questions to be addressed in the working group:
 * Which MPI objects/constructs could benefit and exploit such a knowledge (e.g groups, communicators, shared-memory windows, etc)?
 * How can we envision interactions between MPI and some other programming model/interface (e.g. OpenMP) 
 with regard to hardware topology utilization?
-* How can this WG interact with other WGs that already started to address the same kind of issues, especially for shared-memory?
+* How can this WG interact with other WGs that already started to address the same kind of issues, especially for shared memory?
 * How does this impact other discussed proposals, such as sessions and endpoints for instance?
 * More generally speaking, what kind of interactions are expected with the hybrid WG?
 * What should be the relationship between the proposed interface and the
 mapping/binding mechanisms provided by process managers and/or RJMS? Can we
 (should we?) standardize this also?
 
-Despite such a wide range of questions, answering them is critical for the understanding 
-of hierarchical notions at the application level. We plan to first address the hierarchical 
+Despite such a wide range of questions, answering them is critical for the understanding of hierarchical notions at the application level. We plan to first address the hierarchical 
 communicators interface proposal, as presented informally at the MPI Forum meeting in Portland 
 (Feb 2017) by Inria, and from there open the discussion to the other topics mentioned above.
 

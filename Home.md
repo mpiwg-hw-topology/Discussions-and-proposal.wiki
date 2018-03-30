@@ -7,7 +7,7 @@ To find the relevant contact information for the online meeting please follow th
 
 
 
-* 2018/03/29 (Thursday): EU/JP telco at 9am/GMT+1
+* 2018/03/29 (Thursday): EU/JP telco at 9am/GMT+2
 * 2018/04/05 (Thursday): JP/US telco at 1am/GMT+2
 * 2018/04/12 (Thursday): EU/US telco at 5pm/GMT+2
 * 2018/04/26 (Thursday): EU/JP telco at 9am/GMT+2

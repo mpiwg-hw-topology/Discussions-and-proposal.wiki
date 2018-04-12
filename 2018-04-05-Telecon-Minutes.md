@@ -35,7 +35,7 @@ These slides led to discussions relative to the interest of exposing these coord
 The Fujitsu Approach
 --------------------
 
-In the light of the discussions, Shinji described how Fujitsu MPI has dedicated "MPIX_" calls to query the topology and particularly process coordinates. 
+In the light of the discussions, Shinji described how Fujitsu MPI has dedicated "FJMPI_" calls to query the topology and particularly process coordinates. 
 It appeared that such functions being implemented in a production machine would be of high interest for the WG as an alternative model for the query approach currently envisioned solely through MPI-T.
 One point which is of high interest is the ability to allocate "machine slices" obeying to a given topology, this allows MPI to emit assumptions in terms of ranks' relationship and this is what we
 are willing to explore next -- determining what is the best manner of exposing it.

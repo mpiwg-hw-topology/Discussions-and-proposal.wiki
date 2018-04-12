@@ -15,7 +15,7 @@ Summary
 Recall of Ongoing Tracks and Developments
 -----------------------------------------
 
-We went through the enclosed set of [slides](https://github.com/mpiwg-hw-topology/hw-topology-issues/blob/master/HW-WG-050418.pdf)based on the wiki-page and unfolded with a relatively general point of view the idea of the query approach, considering these points:
+We went through the enclosed set of [slides](https://github.com/mpiwg-hw-topology/hw-topology-issues/blob/master/HW-WG-050418.pdf) based on the wiki-page and unfolded with a relatively general point of view the idea of the query approach, considering these points:
 
 * We want to expose the actual topology
 * We want to expose a distance semantic based on coordinates

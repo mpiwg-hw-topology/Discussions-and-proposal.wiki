@@ -4,7 +4,7 @@ To find the relevant contact information for the online meeting please follow th
 
 [Google Agenda](https://calendar.google.com/calendar/embed?src=qjue7fo4ll8aoublpss6acp3n0%40group.calendar.google.com&ctz=Europe%2FParis)
 [.ics Agenda](https://calendar.google.com/calendar/ical/qjue7fo4ll8aoublpss6acp3n0%40group.calendar.google.com/public/basic.ics)
-
+[countdown](http://wg.paratools.com/mpihw/nextwg.html)
 
 
 * 2018/03/29 (Thursday): EU/JP telco at 9am/GMT+2

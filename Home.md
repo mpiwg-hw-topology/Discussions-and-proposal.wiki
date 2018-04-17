@@ -11,9 +11,10 @@ To find the relevant contact information for the online meeting please follow th
 * 2018/04/05 (Thursday): JP/US telco at 1am/GMT+2
 * 2018/04/12 (Thursday): EU/US telco at 5pm/GMT+2
 * 2018/04/26 (Thursday): EU/JP telco at 9am/GMT+2
-   * **mpibind by Edgar Leon**
+   * ~~mpibind by Edgar Leon~~
 * 2018/05/03 (Thursday): US/JP telco at 1am/GMT+2
 * 2018/05/17 (Thursday): EU/US telco at **4pm/GMT+2**
+   * **mpibind by Edgar Leon**
 * 2018/05/31 (Thursday): EU/JP telco at 9am/GMT+2
 * 2018/06/07 (Thursday): US/JP telco at 1am/GMT+2
 * 2018/06/11-13: F2F meeting in Austin (MPI Forum, exact time TBD)

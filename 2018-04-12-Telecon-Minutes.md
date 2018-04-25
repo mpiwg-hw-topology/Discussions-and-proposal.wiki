@@ -23,8 +23,8 @@ He then introduced the Fujitsu MPI extensions (the list of functions is given be
 * `FJMPI_Topology_cart_reorder`
 * `FJMPI_Topology_sys_rank2xyzabc`
 * `FJMPI_Topology_sys_xyzabc2rank`
-*`FJMPI_Topology_rel_rank2xyzabc`
-*`FJMPI_Topology_rel_xyzabc2rank`
+* `FJMPI_Topology_rel_rank2xyzabc`
+* `FJMPI_Topology_rel_xyzabc2rank`
 
 Guillaume noticed the great number of functions and suggested it would be easier to focus on a subset of them to first enrich the MPI interface with topolgy-aware functions. There was an agreement that the extension from Fujitsu should be pushed as a ticket in from of the Forum to get feedback on the « direct » approach, with the possibility of falling back to MPI-T if the method is judged too intrusive.
 

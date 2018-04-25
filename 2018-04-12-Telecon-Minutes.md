@@ -9,7 +9,7 @@ Participants
 * Shinji Sumimoto (Fujitsu)
 * Edgar Leon (LLNL)
 * Julien Adam (ParaTools)
-* ANL
+* Kavitha Madhu (ANL)
 
 Summary
 ========

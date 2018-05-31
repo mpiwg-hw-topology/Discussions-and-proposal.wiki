@@ -1,4 +1,4 @@
-**mpibind** is an algorithm and infrastructure to map parallel hybrid scientific applications to heterogenous architectures. References follow below. 
+**mpibind** is an algorithm and an infrastructure to map parallel hybrid scientific applications to heterogenous architectures. References follow below. 
 
 [_GTC 2018_] Edgar A. Leon. Mapping MPI+X Applications to Multi-GPU Architectures: A Performance-Portable Approach. _GPU Technology Conference_, March 2018.
 

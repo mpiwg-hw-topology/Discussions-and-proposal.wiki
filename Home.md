@@ -14,8 +14,8 @@ To find the relevant contact information for the online meeting please follow th
 * ~~2018/05/03 (Thursday): US/JP telco at 1am/GMT+2~~
 * ~~2018/05/17 (Thursday): EU/US telco at **4pm/GMT+2**~~
    * ~~**mpibind by Edgar Leon**~~
-* 2018/05/31 (Thursday): EU/JP telco at 9am/GMT+2
-   * **netloc by Brice Goglin**
+* ~~2018/05/31 (Thursday): EU/JP telco at 9am/GMT+2~~
+   * **~~netloc by Brice Goglin~~**
 * 2018/06/07 (Thursday): US/JP telco at 1am/GMT+2
 * 2018/06/12: F2F meeting in Austin (9:00 am -> 12:30 am local time)
    * **Fujitsu's network topology aware extension by Shinji Sumimoto**

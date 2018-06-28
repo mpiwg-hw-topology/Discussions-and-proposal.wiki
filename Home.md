@@ -21,7 +21,7 @@ To find the relevant contact information for the online meeting please follow th
    * ~~**Fujitsu's network topology aware extension by Shinji Sumimoto**~~
 * ~~2018/06/21 (Thursday): EU/JP telco at 9am/GMT+2~~
 => **postponed 2018/06/22 10am/GMT+2**
-* 2018/06/28 (Thursady): US/JP telco at 1am/GMT+2
+* ~~2018/06/28 (Thursady): US/JP telco at 1am/GMT+2~~
 * Summer planning TBD 
 
 # Hardware Topology Working Group Statement

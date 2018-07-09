@@ -11,7 +11,8 @@ Participants
 * Guillaume Mercier (Bordeaux-INP/Inria)
 * Jean-Baptiste BESNARD (ParaTools)
 * Shinji Sumimoto (Fujitsu)
-* Julien Jaeger (ParaTools)
+* Julien Jaeger (CEA)
+* Julien Adam (ParaTools)
 * Brice Goglin (Inria)
 * Edgar Leon (LLNL)
 

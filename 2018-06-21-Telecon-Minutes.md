@@ -3,8 +3,6 @@ Meeting Agenda
 
 Preparation of the ISC Slides
 
-21/06/2018
-
 Participants
 ============
 * Julien Adam (ParaTools)

@@ -22,7 +22,7 @@ To find the relevant contact information for the online meeting please follow th
 * ~~2018/06/21 (Thursday): EU/JP telco at 9am/GMT+2~~
 => **postponed 2018/06/22 10am/GMT+2**
 * ~~2018/06/28 (Thursady): US/JP telco at 1am/GMT+2~~
-* 2018/07/26 (Thursday): EU/JP telco at 9am/GMT+2
+* ~~2018/07/26 (Thursday): EU/JP telco at 9am/GMT+2~~
 * 2018/08/09 (Thursday): EU/US telco at 4pm/GMT+2  
 
 # Hardware Topology Working Group Statement

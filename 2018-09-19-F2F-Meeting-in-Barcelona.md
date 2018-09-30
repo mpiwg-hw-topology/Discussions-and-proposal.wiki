@@ -77,7 +77,7 @@ process.
 
 This is a strawman.  Please critique.
 
-# Guillaume HSPLIT Presentation
+# Guillaume's Hsplit Presentation
 
 Presentation of the « new » interface and comments around the text. 
 

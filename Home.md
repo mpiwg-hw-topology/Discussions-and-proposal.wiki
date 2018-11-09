@@ -27,9 +27,10 @@ To find the relevant contact information for the online meeting please follow th
 * ~~2018/09/19 (Wednesday) : F2F meeting in Barcelona~~  
 * ~~2018/10/10 (Wednesday): EU/JAP telco at 9am/GMT+2~~ **Cancelled**
 * ~~2018/10/24 (Wednesday): EU/US telco at 4pm/GMT+2~~
-* 2018/11/14 (Wednesday): EU/JAP telco at 9am/GMT+2 **Moved to 4pm/GMT+1**
-* 2018/11/28 (Wednesday): EU/US telco at 4pm/GMT+2
-
+* 2018/11/14 (Wednesday): EU/JAP telco at 9am/GMT+2 
+   * **Moved to 4pm/GMT+1**
+* 2018/11/28 (Wednesday): EU/US telco at 4pm/GMT**+1**
+   
 # Hardware Topology Working Group Statement
 ***
 As hardware is rapidly evolving, a wide spectrum of hardware features became available: 

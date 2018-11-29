@@ -31,6 +31,7 @@ To find the relevant contact information for the online meeting please follow th
    * ~~**Moved to 4pm/GMT+1**~~
 * ~~2018/11/28 (Wednesday): EU/US telco at 4pm/GMT+1~~
    * ~~**Moved to 4pm/GMT+1**~~ **Cancelled**
+* 2018/12/04 (Tuesday) : F2F meeting in San José
    
 # Hardware Topology Working Group Statement
 ***

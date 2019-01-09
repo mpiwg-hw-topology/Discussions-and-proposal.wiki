@@ -32,7 +32,7 @@ To find the relevant contact information for the online meeting please follow th
 * ~~2018/11/28 (Wednesday): EU/US telco at 4pm/GMT+1~~
    * ~~**Moved to 4pm/GMT+1**~~ **Cancelled**
 * ~~2018/12/04 (Tuesday) : F2F meeting in San José~~
-* 2018/12/19 (Wednesday): EU/JAP telco at 9am/GMT+1
+* ~~2018/12/19 (Wednesday): EU/JAP telco at 9am/GMT+1~~
 * 2019/01/09 (Wednesday): EU/US telco at 4pm/GMT+1
 * 2019/01/23 (Wednesday): EU/JAP telco at 9am/GMT+1
    

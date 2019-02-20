@@ -35,7 +35,7 @@ To find the relevant contact information for the online meeting please follow th
 * ~~2018/12/19 (Wednesday): EU/JAP telco at 9am/GMT+1~~
 * ~~2019/01/09 (Wednesday): EU/US telco at 4pm/GMT+1~~ **Cancelled**
 * ~~2019/01/23 (Wednesday): EU/JAP telco at 9am/GMT+1~~
-* 2019/02/06 (Wednseday): EU/US telco at 4pm/GMT+1
+* ~~2019/02/06 (Wednseday): EU/US telco at 4pm/GMT+1~~
 * 2019/02/20 (Wednesady): EU/JAP telco at 9am/GMT+1  
 
 # Hardware Topology Working Group Statement

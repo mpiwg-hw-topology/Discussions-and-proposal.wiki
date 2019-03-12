@@ -38,9 +38,9 @@ To find the relevant contact information for the online meeting please follow th
 * ~~2019/02/06 (Wednseday): EU/US telco at 4pm/GMT+1~~
 * ~~2019/02/20 (Wednesady): EU/JAP telco at 9am/GMT+1~~
 * 2019/03/27 (Wednesday): EU/US telco at 4pm/GMT+1
-* 2019/04/03 (Wednesday): **Virtual Meeting at 5pm/GMT+2** about split_types 
+* 2019/04/03 (Wednesday): **MPI Forum Virtual Meeting at 5pm/GMT+2** about split_types 
 * 2019/04/10 (Wednesday): EU/JAP telco at 9am/GMT+2
-* 2019/04/24 (Wednesday): **Virtual Meeting at 5pm/GMT+2** about cartesian topologies   
+* 2019/04/24 (Wednesday): **MPI Forum Virtual Meeting at 5pm/GMT+2** about cartesian topologies   
 
 # Hardware Topology Working Group Statement
 ***

@@ -42,8 +42,8 @@ To find the relevant contact information for the online meeting please follow th
 * ~~2019/04/~~10~~**11** (~~Wednesday~~ **Thursday**): EU/JAP telco ~~at 9am/GMT+2~~ **moved to 04/11 at 9am/GMT+2: Rolf's proposal (part one)~~ **
 * ~~2019/04/15 (**Monday**): EU/JAP telco at 9am/GMT+2 -- **Rolf's proposal (part deux)~~**
 * ~~2019/04/24 (Wednesday): **MPI Forum Virtual Meeting at 5pm/GMT+2** about cartesian topologies (issue #120)~~
-* 2019/05/03 (Friday): EU/US telco at 4pm/GMT+2 -- Rolf's proposal (part three) 
-* 2019/05/09 (Thursday): EU/Jap Telco at 9am/GMT+2 -- Comm_split_type proposal    
+* ~~2019/05/03 (Friday): EU/US telco at 4pm/GMT+2 -- Rolf's proposal (part three)~~ 
+* 2019/05/09 (Thursday) : EU/Jap Telco at 9am/GMT+2 -- Comm_split_type proposal   **=> postposned to 2019/05/10 (Friday) at 9am/GMT+2** 
 
 # Hardware Topology Working Group Statement
 ***

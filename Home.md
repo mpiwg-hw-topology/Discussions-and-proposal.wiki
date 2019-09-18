@@ -50,7 +50,7 @@ To find the relevant contact information for the online meeting please follow th
 * ~~2019/09/08 (Sunday): F2F meeting in Zürich at 9am/GMT+2~~
 * 2019/09/18 (Wednesday): EU/US telco at ~~4pm/GMT+2~~ => **3pm/GMT+2**
   * Preparation for the upcoming Virtual Meeting 
-* 2019/09/25 (Wednesay): EU/Jap Telco at 9am/GMT+2
+* 2019/09/25 (Wednesay): EU/Jap Telco at ~~9am/GMT+2~~ => **10am/GMT+2**
   * Preparation for the upcoming Virtual Meeting
 # Hardware Topology Working Group Statement
 ***

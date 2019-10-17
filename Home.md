@@ -54,8 +54,10 @@ To find the relevant contact information for the online meeting please follow th
   * ~~Preparation for the upcoming Virtual Meeting~~
 * ~~2019/10/09 (Wednesday): EU/US telco at 4pm/GMT+2~~
   * ~~Discussion about the query function `MPI_Get_hw_subdomain_names` (ticket #154)~~
-* 2019/10/16 (Wednesday): EU/Jap Telco at 10am/GMT+2 => **Moved to 10:30am/GMT+2**
-  * Discussion about tickets #132 and #154, preparation for the 10/23 VM
+* ~~2019/10/16 (Wednesday): EU/Jap Telco at 10am/GMT+2 => **Moved to 10:30am/GMT+2**~~
+  * ~~Discussion about tickets #132 and #154, preparation for the 10/23 VM~~
+* 2019/10/21 (**Monday**): EU/Jap Telco at 10am/GMT+2
+  *  Discussion about tickets #132 and #154, preparation for the 10/23 VM (part deux)
 # Hardware Topology Working Group Statement
 ***
 As hardware is rapidly evolving, a wide spectrum of hardware features became available: 

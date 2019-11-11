@@ -60,7 +60,7 @@ To find the relevant contact information for the online meeting please follow th
   * ~~Discussion about tickets #132 and #154, preparation for the 10/23 VM (part deux)~~
 * 2019/11/06 (Wednesday): EU/US telco at 4pm/**GMT+1**
   * Preparation for the Albuquerque Physical Meeting
-* 2019/11/20 (Wednesday): EU/Jap Telco at 10am/GMT+1
+* 2019/11/20 (Wednesday): EU/Jap Telco at ~~10am/GMT+1~~ => **4pm/GMT+1**
   * Preparation for the Albuquerque Physical Meeting
 
 # Hardware Topology Working Group Statement

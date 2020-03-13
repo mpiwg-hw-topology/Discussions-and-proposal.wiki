@@ -63,6 +63,9 @@ To find the relevant contact information for the online meeting please follow th
 * ~~2019/11/20 (Wednesday): EU/Jap Telco at ~~10am/GMT+1~~ => **4pm/GMT+1**~~
   * ~~Preparation for the Albuquerque Physical Meeting~~
 * 2020/02/18 (Tuesday): Physical Meeting at Portland 2pm (local time)
+* 2020/03/18 (Wednesday):  EU/Jap Telco at 10am/GMT+1
+* 2020/04/01 (Wednesday):  EU/US Telco at 4pm/GMT+2
+
 # Hardware Topology Working Group Statement
 ***
 As hardware is rapidly evolving, a wide spectrum of hardware features became available: 

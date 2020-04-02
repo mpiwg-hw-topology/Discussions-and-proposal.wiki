@@ -2,7 +2,7 @@
 ***
 ## Next Telco: 
 
-**2020/15/02 (Thursday):  EU/JAP at 10am/GMT+2**
+**2020/15/02 (Wednesday):  EU/JAP at 10am/GMT+2**
 
 To find the relevant contact information for the online meeting please follow the [link](https://icl.utk.edu/~bosilca/hwmpiwg/). 
 

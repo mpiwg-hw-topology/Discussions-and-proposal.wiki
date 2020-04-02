@@ -1,11 +1,20 @@
 # Planned telcos/meetings
 ***
-To find the relevant contact information for the online meeting please follow the [link](https://icl.utk.edu/~bosilca/hwmpiwg/). The information will always point to the next WG online meeting.
+## Next Telco: 
+
+**2020/04/02 (Thursday):  EU/US at 5pm/GMT+2**
+
+To find the relevant contact information for the online meeting please follow the [link](https://icl.utk.edu/~bosilca/hwmpiwg/). 
+
+The information will always point to the next WG online meeting.
 
 [Google Agenda](https://calendar.google.com/calendar/embed?src=qjue7fo4ll8aoublpss6acp3n0%40group.calendar.google.com&ctz=Europe%2FParis)
 [.ics Agenda](https://calendar.google.com/calendar/ical/qjue7fo4ll8aoublpss6acp3n0%40group.calendar.google.com/public/basic.ics)
 [countdown](https://wg.paratools.com/nextwg.html)
 
+
+
+## Past Telcos:
 
 * ~~2018/03/29 (Thursday): EU/JP telco at 9am/GMT+2~~
 * ~~2018/04/05 (Thursday): JP/US telco at 1am/GMT+2~~

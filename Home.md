@@ -73,8 +73,8 @@ The information will always point to the next WG online meeting.
   * ~~Preparation for the Albuquerque Physical Meeting~~
 * ~~2020/02/18 (Tuesday): Physical Meeting at Portland 2pm (local time)~~
 * ~~2020/03/18 (Wednesday):  EU/Jap Telco at 10am/GMT+1~~
-* ~~2020/04/01 (Wednesday):  EU/US Telco at **5pm/GMT+2**~~ => **Postponed to Thursday, April the 2nd, 5pm/GMT+2**
-*~~2020/04/02 (Thursday):  EU/US at 5pm/GMT+2~~
+* ~~2020/04/01 (Wednesday):  EU/US Telco at **5pm/GMT+2** => **Postponed to Thursday, April the 2nd, 5pm/GMT+2**~~
+
 
 # Hardware Topology Working Group Statement
 ***

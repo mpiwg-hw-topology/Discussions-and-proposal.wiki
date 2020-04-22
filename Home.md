@@ -2,7 +2,8 @@
 ***
 ## Next Telco: 
 
-**2020/15/02 (Wednesday):  EU/JAP at 10am/GMT+2**
+**TBD**
+
 
 To find the relevant contact information for the online meeting please follow the [link](https://icl.utk.edu/~bosilca/hwmpiwg/). 
 
@@ -74,6 +75,7 @@ The information will always point to the next WG online meeting.
 * ~~2020/02/18 (Tuesday): Physical Meeting at Portland 2pm (local time)~~
 * ~~2020/03/18 (Wednesday):  EU/Jap Telco at 10am/GMT+1~~
 * ~~2020/04/01 (Wednesday):  EU/US Telco at **5pm/GMT+2** => **Postponed to Thursday, April the 2nd, 5pm/GMT+2**~~
+* ~~2020/04/15 (Wednesday):  EU/JAP at 10am/GMT+2~~
 
 
 # Hardware Topology Working Group Statement

@@ -2,8 +2,10 @@
 ***
 ## Next Telco: 
 
-**TBD**
+November the 18th, 3pm (Paris time).
 
+## Recordings pf past meetings
+* [10-28-2011 meeting](https://bigblue.bordeaux-inp.fr/playback/presentation/2.0/playback.html?meetingId=4a40ef62522c78dd78d47a77c72b3dcb5a0f293c-1634820805922)
 
 To find the relevant contact information for the online meeting please follow the [link](https://icl.utk.edu/~bosilca/hwmpiwg/). 
 

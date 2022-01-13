@@ -1,8 +1,9 @@
 # Planned telcos/meetings
 ***
-## Next Telco: 
+## Next Telcos: 
 
-November the 18th, 3pm (Paris time).
+January the 13th 2022, 3pm (Paris time).
+January the 27th 2022, 3pm (Paris time).
 
 ## Recordings of past meetings
 * [10-28-2011 meeting](https://bigblue.bordeaux-inp.fr/playback/presentation/2.0/playback.html?meetingId=4a40ef62522c78dd78d47a77c72b3dcb5a0f293c-1634820805922)

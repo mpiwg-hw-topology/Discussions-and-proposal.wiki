@@ -17,7 +17,6 @@ The information will always point to the next WG online meeting.
 
 [Google Agenda](https://calendar.google.com/calendar/embed?src=qjue7fo4ll8aoublpss6acp3n0%40group.calendar.google.com&ctz=Europe%2FParis)
 [.ics Agenda](https://calendar.google.com/calendar/ical/qjue7fo4ll8aoublpss6acp3n0%40group.calendar.google.com/public/basic.ics)
-[countdown](https://wg.paratools.com/nextwg.html)
 
 
 
